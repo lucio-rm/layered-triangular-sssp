@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+bin/
+*.o
+*.out
+bench_cpp
+benchmarks/raw/*.csv
+.DS_Store
