@@ -1,0 +1,4 @@
+archive/** linguist-vendored
+docs/** linguist-documentation
+paper/** linguist-documentation
+benchmarks/raw/** linguist-vendored
